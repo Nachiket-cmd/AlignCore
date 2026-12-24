@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E-invoicing from Oracle Fusion: connecting to ONESOURCE E-Invoicing and Pagero | AlignCore Solutions</title>
+  <meta name="description" content="How ERP invoices reach tax authorities through ONESOURCE E-Invoicing and Pagero, and what to get right before go-live.">
+  <link rel="canonical" href="https://aligncoresolutions.com/blog/e-invoicing-from-oracle-fusion.html">
+  <meta name="theme-color" content="#0B1C2E">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AlignCore Solutions">
+  <meta property="og:title" content="E-invoicing from Oracle Fusion: connecting to ONESOURCE E-Invoicing and Pagero | AlignCore Solutions">
+  <meta property="og:description" content="How ERP invoices reach tax authorities through ONESOURCE E-Invoicing and Pagero, and what to get right before go-live.">
+  <meta property="og:image" content="https://aligncoresolutions.com/assets/img/og-image.jpg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Oswald:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header dark">
+  <div class="container">
+    <a class="brand" href="../index.html" aria-label="AlignCore Solutions home">
+      <picture>
+        <source srcset="../assets/img/logo.webp" type="image/webp">
+        <img src="../assets/img/logo.png" alt="AlignCore" width="218" height="128">
+      </picture>
+    </a>
+    <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+      <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="../index.html#capabilities">Capabilities</a>
+      <a href="../index.html#delivery">Delivery</a>
+      <a href="../index.html#testimonials">Testimonials</a>
+      <a href="index.html" class="is-active" aria-current="page">Blog</a>
+      <a href="../index.html#team">Team</a>
+      <a class="btn btn--primary btn--sm" href="../index.html#contact">Book a consultation</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero dark grid-bg">
+    <div class="slant" aria-hidden="true" style="top:-40px; right:-120px; width:480px; height:140px; background:#2BB8AB; opacity:.09"></div>
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><a href="index.html">Blog</a></nav>
+      <h1>E-invoicing from Oracle Fusion: connecting to ONESOURCE E-Invoicing and Pagero</h1>
+      <p class="sub">Country mandates keep arriving. A practical look at how invoices travel from your ERP to the tax authority — and what to get right first.</p>
+      <div class="post-head__meta"><span class="cat">E-invoicing</span><span>By the AlignCore team</span><span>5 min read</span></div>
+    </div>
+  </section>
+
+  <article class="article">
+    <p>More and more countries require invoices to be sent electronically, in a set format, often through a government platform before or as they reach the customer. For a multinational business, that means many countries, many formats and many deadlines.</p>
+    <p>We deliver e-invoicing integrations from Oracle Fusion, SAP and custom applications to <strong>ONESOURCE E-Invoicing with Pagero</strong> and to <strong>SAP Document and Reporting Compliance (DRC)</strong>, and have taken e-invoicing live in more than 10 countries.</p>
+
+    <h2>How an e-invoice travels</h2>
+    <ol>
+      <li><strong>The invoice is created in the ERP</strong>, as it always has been, with tax calculated by your tax engine.</li>
+      <li><strong>The integration picks it up</strong> and sends the invoice data to the e-invoicing platform.</li>
+      <li><strong>The platform converts it</strong> into the format each country requires and delivers it through the right channel — to the tax authority, the customer, or both.</li>
+      <li><strong>Status comes back</strong>: accepted, rejected or waiting. That status needs to flow back into the ERP so your team can act on it.</li>
+    </ol>
+
+    <h2>Choosing the connection</h2>
+    <p>There is rarely one right way to connect. Depending on the ERP and the landscape, we use standard connectors, HTTP or SOAP web services, or custom REST APIs built for the client's process. The right choice depends on volume, how quickly status must come back, and what your IT team can support long-term.</p>
+
+    <h2>What to get right before go-live</h2>
+    <ul>
+      <li><strong>Master data.</strong> Tax registration numbers, legal names and addresses for customers and your own entities must be complete and correct. Most rejections start here.</li>
+      <li><strong>Country-by-country planning.</strong> Mandates have different start dates and rules. Roll out in waves that follow the deadlines.</li>
+      <li><strong>Testing with real scenarios.</strong> Credit notes, corrections and cross-border invoices behave differently from a simple domestic sale.</li>
+      <li><strong>Monitoring rejections.</strong> Someone must own the rejected-invoice queue from day one, with a clear way to fix and resend.</li>
+    </ul>
+
+    <div class="callout"><strong>Takeaway:</strong> e-invoicing is part tax, part integration and part master data. Treat all three together and new country mandates become routine.</div>
+      <div class="post-cta">
+        <p>Facing a similar challenge?</p>
+        <a class="btn btn--primary" href="../index.html#contact">Talk to an expert
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+  </article>
+
+  <section class="section more-posts">
+    <div class="container">
+      <div class="section-head"><div><p class="eyebrow">Keep reading</p><h2 class="h2">More from <span class="accent">the blog.</span></h2></div></div>
+      <div class="cards post-list" data-posts="3" data-base="" data-exclude="e-invoicing-from-oracle-fusion"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <picture>
+      <source srcset="../assets/img/logo.webp" type="image/webp">
+      <img src="../assets/img/logo.png" alt="AlignCore" width="218" height="128" loading="lazy">
+    </picture>
+    <p>© <span id="year">2026</span> AlignCore Solutions LLC. Helping enterprises automate indirect tax — at scale, across borders.</p>
+    <nav aria-label="Footer">
+      <a href="index.html">Blog</a>
+      <a href="../privacy-policy/">Privacy Policy</a>
+      <a href="https://www.linkedin.com/company/aligncore-solutions-llc/" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="../assets/js/posts.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>
